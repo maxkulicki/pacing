@@ -1,7 +1,9 @@
 # Dziennik energii
 
 Godzinowy dziennik energii do pacingu (CFS/ME). Działa jako aplikacja na iPhonie (PWA), offline.
-Wszystkie dane są tylko w pamięci przeglądarki na urządzeniu (IndexedDB); repozytorium zawiera wyłącznie kod.
+Dane są w pamięci przeglądarki na urządzeniu (IndexedDB); to repozytorium zawiera wyłącznie kod.
+Opcjonalna synchronizacja (zakładka Dane) zapisuje je w osobnym prywatnym repozytorium (np. `pacing-data`),
+zaszyfrowane AES-256-GCM tym samym kluczem co aplikacja: plik na miesiąc (`RRRR-MM.json`) plus `cfg.json` z listami.
 
 Instalacja: otwórz stronę w Safari → Udostępnij → „Do ekranu początkowego”.
 
